@@ -12,10 +12,10 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ReceiptLong
 import androidx.compose.material.icons.rounded.BarChart
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.Icecream
-import androidx.compose.material.icons.rounded.ReceiptLong
 import androidx.compose.material.icons.rounded.WbSunny
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -55,7 +55,7 @@ fun MoreScreen(
         ) {
             item { MenuRow(Icons.Rounded.WbSunny, "Preparar el día", "Stock inicial y precios de hoy", onPreparar) }
             item { MenuRow(Icons.Rounded.Icecream, "Catálogo de sabores", "Agregar o quitar maní, fresa, limón…", onCatalogo) }
-            item { MenuRow(Icons.Rounded.ReceiptLong, "Costos e insumos", "Cobertura, maní, envases y más", onCostos) }
+            item { MenuRow(Icons.AutoMirrored.Rounded.ReceiptLong, "Costos e insumos", "Cobertura, maní, envases y más", onCostos) }
             item { MenuRow(Icons.Rounded.BarChart, "Reportes", "Semana, mes y exportar a Excel", onReportes) }
         }
     }

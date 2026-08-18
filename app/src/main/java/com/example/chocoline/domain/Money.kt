@@ -5,7 +5,7 @@ import java.util.Locale
 import kotlin.math.roundToLong
 
 object Money {
-    private val localePe = Locale("es", "PE")
+    private val localePe = Locale.forLanguageTag("es-PE")
 
     fun format(cents: Long): String {
         val formatter = NumberFormat.getNumberInstance(localePe)

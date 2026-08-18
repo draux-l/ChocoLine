@@ -7,7 +7,7 @@ import java.util.Locale
 import java.util.TimeZone
 
 object Fechas {
-    private val localePe = Locale("es", "PE")
+    private val localePe = Locale.forLanguageTag("es-PE")
 
     fun hoy(timeZone: TimeZone = TimeZone.getDefault()): String = formatear(Date(), timeZone)
 
