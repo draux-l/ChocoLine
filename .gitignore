@@ -13,3 +13,19 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# opencode agent cache
+/.atl/
+
+# IntelliJ / Android Studio — catch-all root
+/.idea/
+
+# Kotlin compiler caches
+/.kotlin/
+
+# Android build outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
